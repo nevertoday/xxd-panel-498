@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 498｜Blunt-Line Colour Pop: keeps the photo above and redraws its subject and dynamic details on cool white as a naive line-and-spot-colour drawing. Blunt dry-brush black outlines leave main shapes hollow, while one focal spot drops its outline for overlapping flat fills so a tiny high-chroma photo hue pops from the linework. One small centred cluster leaves wide margins, a taller top than bottom margin and untouched empty space, with two centred exhibition-label lines below: a concrete title without sentiment and a lighter archival note, any language; Chinese, when used, in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-498 or asks for blunt-line spot colour, dry-brush naive line art or witty minimalist editorial drawings from a photo.",
+  "short_description": "钝线跳色：把照片主体收成冷白底上的钝拙黑线简笔，一处焦点撤边跳出亮彩，下配两行展签图注",
+  "zh-CN": {
+    "name": "钝线跳色",
+    "tagline": "把照片主体收成冷白底上的钝拙黑线简笔，一处焦点撤边跳出亮彩，下配两行展签图注。",
+    "look": "上半留着原照片的真实摄影风貌，里面的主体、动态细节和现场光影都还是拍摄时的样子。下半在冷白底色上做成手绘单线点彩的稚拙简笔小画：用带干擦笔锋的钝拙黑线提炼主体与动作，主形内部留空透出白底，只在唯一一处焦点撤去黑边、用无轮廓叠切平涂叠上亮色，让色彩直接从线稿里跳脱出来；色相跟着照片走，整体高调洁净，由无彩冷白底衬出小块高纯鲜亮撞色，明快、俏皮又松弛。画面以中轴对称和上下均衡定住重心，整组图文收成一小簇落在下半中央，空白远多于图文，四边页边距宽且不碰画边，天头留得比地脚更高，元素之间疏朗留气，空白处不添任何装饰。小画正下方居中排着两行展签式的图注，文字不限语种，用到中文时一律用简体；首行略大作标题，只取照片里的具体物件、动作或地点而不写感悟，次行更小更淡作档案注释，语气跟着照片情绪走，透出诙谐轻盈的极简编辑气息。",
+    "traits": [
+      "冷白底钝拙干擦黑线",
+      "主形留空与一处撤边跳色",
+      "无轮廓叠切平涂高纯撞色",
+      "中央小簇与天头大于地脚",
+      "空白远多于图文无装饰",
+      "画下居中两行展签图注"
+    ],
+    "good": [
+      "轮廓利落、带生动小动作或俏皮瞬间的人物与宠物：在篮子里打哈欠的猫、从门窗探头笑的人、穿着亮色雨衣的身影",
+      "造型好认且自带一处亮色的日常物件、点心与盆栽：泡沫里的橡皮小鸭、配着红黄酱瓶的热狗、陶盆里的仙人掌、亮色茶壶",
+      "主体明确、配色清爽的小景与交通工具：停在海岸路边的蓝色露营车、草甸上的绿色帐篷、靠在白墙前的亮色单车",
+      "带点反差幽默或轻松日常感的抓拍，做成稚拙小画和两行展签注释后格外契合诙谐轻盈的气质"
+    ],
+    "poor": [
+      "想画成写实光影、深暗底色或整张铺满浓重彩色的需求，这里保持冷白无彩底、主形留空透底，只靠小块鲜亮色点亮",
+      "想把插画放大铺满下半、元素碰边出血、做成偏置非对称，或在空白处加边框和花纹装饰的需求",
+      "想要光滑机械的矢量线条、写抒情感悟或长段文案，或用到中文时希望写成繁体的需求",
+      "人群拥挤、杂物铺满画面或缺少明确主体和动态焦点的平淡远景，收成中央一小簇简笔后会失掉看点"
+    ]
+  },
+  "en": {
+    "name": "Blunt-Line Colour Pop",
+    "tagline": "Turns your photo into hollow blunt-line art on cool white, with one vivid colour pop and two label lines.",
+    "look": "The upper half keeps the photograph as it was taken, leaving its subject, dynamic details and natural light intact. The lower half turns it into a naive minimal line-and-spot-colour drawing on a cool-white ground: blunt black outlines with dry-brush edges trace the subject and gesture while leaving the main shapes hollow to the white ground, and only a single focal spot drops its outline for outlineless overlapping flat fills so a bright accent leaps straight from the linework; hues follow the photo in a clean high-key register where the achromatic ground sets off a tiny patch of vivid contrasting colour, feeling bright, playful and relaxed. Built on central-axis symmetry with balanced top-and-bottom weight, the whole drawing-and-caption group gathers into one small cluster in the middle of the lower half, where empty space far outweighs content, wide margins frame all four sides with nothing touching any edge, the top margin sits taller than the bottom margin, spacing stays airy, and nothing decorative enters the blank field. Centred beneath the drawing are two exhibition-label caption lines in any language, using simplified characters whenever Chinese is chosen: a slightly larger title naming a concrete object, action or place from the photo without sentiment, above a smaller lighter archival note attuned to the photo's mood, leaving a witty, light minimalist editorial look.",
+    "traits": [
+      "Cool-white ground, blunt dry-brush lines",
+      "Hollow main shapes, one outlineless colour pop",
+      "Overlapping flat fills, high-chroma contrast",
+      "Small centred cluster, taller top margin",
+      "Vast empty space, zero blank-area ornaments",
+      "Two centred exhibition-label caption lines"
+    ],
+    "good": [
+      "A person or pet with a crisp outline and lively gesture: a tabby cat yawning in a basket, someone laughing from a window, a walker in a bright raincoat",
+      "Everyday objects, snacks or potted plants with simple shapes and one standout hue: a rubber duck in foam, a hot dog with sauce bottles, a cactus in terracotta, a bright teapot",
+      "Clean outdoor vignettes, vehicles or simple structures anchored by one vivid piece: a blue camper van by the coast, a green tent in a meadow, a colourful bicycle against a white wall",
+      "Lighthearted or playfully offbeat snapshots whose humour pairs naturally with naive line art and deadpan exhibition-label captions"
+    ],
+    "poor": [
+      "Requests for realistic shading, dark grounds or rich colour across the whole figure, since the lower half stays cool white with hollow shapes and only a tiny vivid pop",
+      "Requests to fill the lower half edge to edge, bleed off the sides, shift into asymmetric layouts or decorate the blank space with frames or motifs",
+      "Requests for slick mechanical vector lines, sentimental reflections, long paragraphs or traditional Chinese characters",
+      "Crowded scenes, cluttered piles of tiny objects or flat distant landscapes without a clear focal gesture, which lose their point once distilled into a tiny cluster"
+    ]
+  },
+  "ja": {
+    "name": "鈍線のさし色小画",
+    "tagline": "写真の主体を冷白の地に鈍い黒線で描き、一か所の鮮やかなさし色と二行の展示ラベルを添えます。",
+    "look": "上半分は撮られたままの写真で、写っている主体や動きの気配、自然な光をそのまま残します。下半分は冷たい白地に描く素朴な手描きの線描とさし色の小さな挿絵になり、かすれた筆先をもつ鈍く素朴な黒線で主体と動きをすくい上げ、主な形の内側は塗らずに白地を透かせたまま、ただ一か所の焦点だけ輪郭線を外して輪郭なしの重ね平塗りを施し、鮮やかな色を線画から軽やかに浮かび上がらせます。色相は写真に沿って明るく澄んだ高調に整え、無彩色の冷白地に小さく純度の高い対比色を効かせて、朗らかで茶目っ気があり肩の力が抜けた印象を生み、中央の軸で左右対称かつ上下の均衡を保ちながら、絵と文字を下半分の真ん中の小さなひとまとまりに収めて、四方に広い余白をとって端には触れず、天の余白を地より広く空け、余白には飾りを一切足しません。絵の真下には展示室のキャプションのような二行の注釈を中央揃えで置き、言語は自由で中国語を使うときは簡体字に統一し、上のやや大きな題には写真に写る具体的な物や動作、場所だけを感想抜きで記し、下の小さく淡い一行には写真の気分に寄り添う記録注記を添え、機知と軽やかさのある極簡のエディトリアル表現に仕上げます。",
+    "traits": [
+      "冷白の地に鈍くかすれた黒線",
+      "内側を白く残し一点だけ線なし彩色",
+      "輪郭なしの重ね平塗りと高彩度のさし色",
+      "中央の小さなまとまりと天広の余白",
+      "絵より広い無装飾の空白",
+      "絵の下に中央揃えの二行展示ラベル"
+    ],
+    "good": [
+      "輪郭がはっきりし動きや表情に愛嬌のある人や動物：かごであくびをする猫、窓からのぞいて笑う人、鮮やかなレインコート姿",
+      "形が単純で一点の色が映える日用品や食べ物、鉢植え：泡の中のあひるのおもちゃ、ソース瓶とホットドッグ、素焼き鉢のサボテン、赤い急須",
+      "主役が明快で色味を拾いやすい乗り物や小さな風景：海辺の青いキャンピングカー、草原の緑のテント、白い壁の前の自転車",
+      "ちょっとしたユーモアや肩の抜けた日常感があるスナップ（素朴な小画と二行の展示ラベルが軽やかに噛み合います）"
+    ],
+    "poor": [
+      "写実的な陰影や暗い地色、画面全体を濃い色で塗りつぶす仕上がりを求める場合（冷白の地に中抜きの線画と小さな鮮色のみで組まれます）",
+      "下半分いっぱいに描きたい、端まで裁ち落としたい、非対称に寄せたい、あるいは余白に枠や模様を飾りたい場合",
+      "均一で機械的なベクター線、感想や長い文章、中国語の繁体字表記を求める場合",
+      "人混みや細かい物がぎっしり並ぶ場面、主役や動きの焦点がつかみにくい平坦な遠景（小さな簡筆のまとまりにすると見どころが薄れます）"
+    ]
+  },
+  "ko": {
+    "name": "뭉툭선 포인트 색",
+    "tagline": "사진 속 주체를 차가운 흰 바탕의 뭉툭한 검은 선화로 간추리고, 한 곳의 선명한 색과 두 줄 전시 주석을 얹습니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라서 화면 속 주체와 생동감 있는 디테일, 자연스러운 빛이 원래 모습대로 남습니다. 아래쪽은 차가운 흰 바탕 위에 손으로 그린 단선과 포인트 색의 소박한 작은 삽화로 바뀌며, 마른 붓결이 살아 있는 뭉툭하고 투박한 검은 선으로 주체와 동작을 간추리고, 주된 형태 안쪽은 비워 바탕이 드러나게 두되 단 한 곳의 초점만 윤곽선을 걷어 내고 테두리 없는 겹침 평칠을 올려 밝은 색이 선화 밖으로 경쾌하게 튀어나오게 합니다. 색상은 사진을 따르되 맑고 높은 명도로 정리해 무채색 바탕 위에 채도 높은 작은 대비 색을 얹어 산뜻하고 장난스러우며 편안한 기운을 전하고, 가운데 축의 좌우 대칭과 위아래 균형으로 중심을 잡아 그림과 글자를 아래쪽 한가운데의 작은 무리로 모아 두며, 네 면에 넉넉한 여백을 두고 가장자리에 닿지 않게 하되 위쪽 여백을 아래쪽보다 넓게 비우고 빈자리에는 어떤 장식도 넣지 않습니다. 그림 바로 아래에는 전시 설명표 같은 두 줄 주석을 가운데 정렬로 배치하며, 언어는 자유이고 중국어를 쓸 때는 간체자만 쓰되, 위쪽의 약간 큰 제목은 사진 속 구체적인 사물이나 동작, 장소만 감상 없이 적고 아래쪽의 작고 옅은 줄은 사진의 정서를 따르는 아카이브 주석으로 달아 재치 있고 가벼운 극간 편집 미감을 완성합니다.",
+    "traits": [
+      "차가운 흰 바탕과 마른 붓결의 뭉툭한 검은 선",
+      "안쪽을 비운 주형과 한 곳의 윤곽 없는 포인트 색",
+      "테두리 없는 겹침 평칠과 선명한 대비 색",
+      "한가운데 작은 무리와 아래보다 넓은 위쪽 여백",
+      "그림보다 훨씬 넓은 무장식 빈칸",
+      "그림 아래 가운데 정렬 두 줄 전시 주석"
+    ],
+    "good": [
+      "윤곽이 깔끔하고 생동감 있는 동작이나 익살이 담긴 사람과 동물: 바구니에서 하품하는 고양이, 창밖으로 고개를 내밀어 웃는 사람, 밝은 우비를 입은 행인",
+      "모양이 단순하면서 눈에 띄는 색 포인트가 있는 일상 소품과 음식, 화분: 거품 속 고무 오리, 소스 병과 핫도그, 토분의 선인장, 빨간 주전자",
+      "주인공이 또렷하고 배색이 상쾌한 작은 풍경과 탈것: 해안 도로의 파란 캠핑카, 풀밭 위의 초록 텐트, 흰 벽 앞의 색 자전거",
+      "가벼운 유머나 엉뚱한 일상이 담긴 스냅(소박한 작은 선화와 담백한 두 줄 전시 주석이 잘 어울립니다)"
+    ],
+    "poor": [
+      "사실적인 명암이나 어두운 바탕, 형태 전체를 진한 색으로 꽉 채우고 싶은 경우(차가운 흰 바탕에 속이 빈 선화와 작은 선명한 색 한 점만 남깁니다)",
+      "아래쪽을 가득 채우거나 가장자리에 닿게 그리거나, 비대칭으로 치우치게 두거나, 빈칸에 테두리와 장식을 넣고 싶은 경우",
+      "매끈하고 기계적인 벡터 선이나 감상문, 긴 문구, 중국어 번체자 표기를 원하는 경우",
+      "사람이 빼곡한 장면이나 자잘한 물건이 뒤섞인 화면, 뚜렷한 주체나 동작 없이 밋밋한 원경(한가운데 작은 간필 무리로 줄이면 볼거리가 사라집니다)"
+    ]
+  },
+  "ar": {
+    "name": "الخط الجاف ببقعة لون",
+    "tagline": "يحوّل صورتك إلى رسم خطي جاف ومفرّغ على أبيض بارد، تضيئه بقعة لون زاهية واحدة وسطرا تعليق كبطاقة معرض.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية الحقيقية كما التُقطت، بما تحمله من عنصر وتفاصيل حركية وإضاءة طبيعية. ويتحوّل النصف السفلي إلى رسم يدوي مبسّط وساذج بالخط وبقعة اللون على أرضية بيضاء باردة، يختزل الموضوع وحركته بخطوط سوداء سميكة جافة الحواف تترك داخل الأشكال الرئيسة فارغاً يشفّ عن بياض الأرضية، بينما تتخلّى بؤرة واحدة فقط عن الخط المحيط لتستقبل تلويناً مسطّحاً متراكباً بلا حدود يقفز منه اللون الزاهي خارج الخطوط. وتُستمد الألوان من الصورة في سلم مضيء ونظيف تبرز فيه الأرضية البيضاء المحايدة بقعة صغيرة عالية التشبع ومتباينة تبعث الخفة والمرح والاسترخاء، ضمن تكوين يقوم على التناظر المحوري وتوازن الثقل بين الأعلى والأسفل، حيث تتجمّع الرسوم والكتابة في كتلة وسطية صغيرة من النصف السفلي، يفوق فيها الفراغ المحتوى بكثير مع هوامش واسعة من الجهات الأربع لا يلامسها شيء، وهامش علوي أوسع من السفلي، ومسافات رحبة خالية من أي زخرف. وأسفل الرسم مباشرة يتوسّط سطرا تعليق يشبهان بطاقة معرض بأي لغة، وبالأحرف الصينية المبسطة عند استعمال الصينية: عنوان أكبر قليلاً يسمّي شيئاً أو حركة أو مكاناً محدداً من الصورة بلا عبارات وجدانية، وتحته سطر أصغر وأخف بمثابة ملاحظة أرشيفية توافق مزاج الصورة، ليخرج العمل بجمالية تحريرية مختزلة خفيفة وطريفة.",
+    "traits": [
+      "أرضية بيضاء باردة وخطوط سوداء جافة",
+      "أشكال رئيسة مفرّغة وبؤرة لون واحدة بلا محيط",
+      "تلوين مسطّح متراكب وتباين لوني زاهٍ",
+      "كتلة وسطية صغيرة وهامش علوي أوسع من السفلي",
+      "فراغ واسع يغلب المحتوى بلا أي زخارف",
+      "سطرا تعليق وسطيان كبطاقة معرض أسفل الرسم"
+    ],
+    "good": [
+      "شخص أو حيوان أليف بمحيط واضح وحركة لطيفة: قطة تتثاءب في سلة خوص، شخص يضحك مطلّاً من نافذة، عابر بمعطف مطر زاهٍ",
+      "أغراض يومية أو أطعمة أو نباتات أصص بشكل بسيط ولون بارز واحد: بطة مطاطية وسط الرغوة، شطيرة مع عبوتي صلصة، صبار في أصيص فخاري، إبريق شاي زاهٍ",
+      "مشاهد خارجية بسيطة أو مركبات أو مبانٍ صغيرة يبرز فيها عنصر ملون واضح: عربة تخييم زرقاء على طريق ساحلي، خيمة خضراء في مرج، دراجة ملونة أمام جدار أبيض",
+      "لقطات يومية خفيفة الظل أو ذات طرافة هادئة تنسجم فيها البساطة الخطية مع سطري التعليق الأرشيفيين"
+    ],
+    "poor": [
+      "طلب تظليل واقعي أو أرضيات داكنة أو تلوين كامل الأشكال بألوان كثيفة، إذ يبقى النصف السفلي أبيض بارداً بأشكال مفرّغة وبقعة لون صغيرة زاهية",
+      "طلب ملء النصف السفلي حتى الحواف، أو تجاوز الهوامش، أو تكوين غير متماثل، أو إضافة إطارات وزخارف في المساحات الفارغة",
+      "طلب خطوط متجهية آلية ناعمة، أو عبارات وجدانية طويلة، أو كتابة الصينية بالأحرف التقليدية",
+      "مشاهد مزدحمة بالناس أو فوضى مكدسة بالتفاصيل الصغيرة أو مناظر بعيدة رتيبة بلا بؤرة حركة واضحة، إذ تفقد جاذبيتها عند اختزالها في كتلة صغيرة"
+    ]
+  }
+}
