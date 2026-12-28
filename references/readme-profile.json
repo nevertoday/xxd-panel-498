@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 498｜Blunt-Line Colour Pop: keeps the photo above and redraws its subject and dynamic details on cool white as a naive line-and-spot-colour drawing. Blunt dry-brush black outlines leave main shapes hollow, while one focal spot drops its outline for overlapping flat fills so a tiny high-chroma photo hue pops from the linework. One small centred cluster leaves wide margins, a taller top than bottom margin and untouched empty space, with two centred exhibition-label lines below: a concrete title without sentiment and a lighter archival note, any language; Chinese, when used, in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-498 or asks for blunt-line spot colour, dry-brush naive line art or witty minimalist editorial drawings from a photo.",
-  "short_description": "钝线跳色：把照片主体收成冷白底上的钝拙黑线简笔，一处焦点撤边跳出亮彩，下配两行展签图注",
+  "short_description": "粗黑线配亮色·无轮廓平涂·素白护照夹：把照片主体收成冷白底上的钝拙黑线简笔，一处焦点撤边跳出亮彩，下配两行展签图注",
   "zh-CN": {
-    "name": "钝线跳色",
+    "name": "粗黑线配亮色·无轮廓平涂·素白护照夹",
+    "old_name": "钝线跳色",
+    "open": "整张照片的风景都退成了大片冷白，只在正中间留下一小簇黑线画。几块亮色搁在线外头，也不描边，看着像刚蹭上去的。",
+    "points": [
+      {
+        "title": "深棕变白还是它",
+        "text": "在草地上奔跑的贵宾犬那张，深棕卷毛退成了透底的白，脖子上的小红牌却照旧挂着。只要红牌和飞起的卷耳还在，变了色也还是那只狗。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "风筝线外多了句英文",
+        "text": "海滩放风筝那张，一根细线把蝴蝶风筝牵在黑影手里，底下的小字写着「一点风，回家的路很长」。风筝涂得又艳又粗，小字却细淡工整得像展签。这么一对照，随手画的涂鸦就有了展品的架势。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "想让哪块颜色跳出来，就别给它画黑边。别处都有黑线管着，唯独这一团敞着口，眼睛自己会奔过去。蓝鸟背后那团明黄就是这么亮起来的。画一杯橘子汁也行，杯子勾线，橘色泼在杯子外头。",
+    "trick_prompt": "冷白底手绘单线点彩小画，钝拙干擦黑线勾出主体，主形留空透底，仅一处焦点撤边叠亮色；整组收在中央一小簇，下排两行简短图注。",
+    "when": "动作清楚的生活照：奔跑的狗、枝头的小鸟、海滩躺椅，或者野餐毯。",
     "tagline": "把照片主体收成冷白底上的钝拙黑线简笔，一处焦点撤边跳出亮彩，下配两行展签图注。",
     "look": "上半留着原照片的真实摄影风貌，里面的主体、动态细节和现场光影都还是拍摄时的样子。下半在冷白底色上做成手绘单线点彩的稚拙简笔小画：用带干擦笔锋的钝拙黑线提炼主体与动作，主形内部留空透出白底，只在唯一一处焦点撤去黑边、用无轮廓叠切平涂叠上亮色，让色彩直接从线稿里跳脱出来；色相跟着照片走，整体高调洁净，由无彩冷白底衬出小块高纯鲜亮撞色，明快、俏皮又松弛。画面以中轴对称和上下均衡定住重心，整组图文收成一小簇落在下半中央，空白远多于图文，四边页边距宽且不碰画边，天头留得比地脚更高，元素之间疏朗留气，空白处不添任何装饰。小画正下方居中排着两行展签式的图注，文字不限语种，用到中文时一律用简体；首行略大作标题，只取照片里的具体物件、动作或地点而不写感悟，次行更小更淡作档案注释，语气跟着照片情绪走，透出诙谐轻盈的极简编辑气息。",
     "traits": [
